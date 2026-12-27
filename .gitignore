@@ -1,0 +1,7 @@
+node_modules/
+.env
+db/data.sqlite
+db/data.sqlite-wal
+db/data.sqlite-shm
+*.log
+.vercel
